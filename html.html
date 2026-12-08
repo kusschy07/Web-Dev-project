@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML Basics | CodeLearn Hub</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="logo" href="index.html">Code<span>Learn</span> Hub</a>
+      <nav class="desktop-nav">
+        <a href="index.html">Home</a
+        ><a href="tutorials.html" class="active">Tutorials</a
+        ><a href="about.html">About</a>
+      </nav>
+      <div class="top-actions">
+        <button id="themeToggle" class="icon-btn">🌙</button
+        ><button id="menuToggle" class="icon-btn mobile-only">☰</button>
+      </div>
+    </header>
+    <div id="mobileMenu" class="mobile-menu">
+      <a href="index.html">Home</a><a href="tutorials.html">Tutorials</a
+      ><a href="about.html">About</a>
+    </div>
+    <main class="article-layout">
+      <aside class="article-sidebar">
+        <h3>HTML</h3>
+        <a href="#basics">Basics</a><a href="#headings">Headings & Links</a
+        ><a href="#structure">Structure</a>
+      </aside>
+      <article class="article">
+        <p class="eyebrow">HTML TUTORIAL</p>
+        <h1>HTML Basics</h1>
+        <p class="lead">
+          HTML provides the structure of a webpage using elements called tags.
+        </p>
+        <h2 id="basics">1. Basic HTML</h2>
+        <pre><code>&lt;h1&gt;My Website&lt;/h1&gt;
+&lt;p&gt;Welcome to my website.&lt;/p&gt;</code></pre>
+        <h2 id="headings">2. Headings and Links</h2>
+        <p>Headings organize content. Links connect one page to another.</p>
+        <pre><code>&lt;h1&gt;Main Heading&lt;/h1&gt;
+&lt;a href="tutorials.html"&gt;Tutorials&lt;/a&gt;</code></pre>
+        <h2 id="structure">3. Basic Page Structure</h2>
+        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;My Page&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Hello&lt;/h1&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+        <div class="ad-placeholder"><span>Advertisement</span></div>
+        <a class="btn primary" href="tutorials.html">← Back to tutorials</a>
+      </article>
+    </main>
+    <footer><p>© 2026 CodeLearn Hub</p></footer>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tutorials | CodeLearn Hub</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="logo" href="index.html">Code<span>Learn</span> Hub</a>
+      <nav class="desktop-nav">
+        <a href="index.html">Home</a
+        ><a href="tutorials.html" class="active">Tutorials</a
+        ><a href="about.html">About</a>
+      </nav>
+      <div class="top-actions">
+        <button id="themeToggle" class="icon-btn">🌙</button
+        ><button id="menuToggle" class="icon-btn mobile-only">☰</button>
+      </div>
+    </header>
+    <div id="mobileMenu" class="mobile-menu">
+      <a href="index.html">Home</a><a href="tutorials.html">Tutorials</a
+      ><a href="about.html">About</a>
+    </div>
+
+    <main class="page">
+      <div class="page-title">
+        <p class="eyebrow">LEARNING LIBRARY</p>
+        <h1>Programming Tutorials</h1>
+        <p>Choose a language and start learning.</p>
+      </div>
+      <div class="filter-bar">
+        <input
+          id="tutorialSearch"
+          type="search"
+          placeholder="Search tutorials..."
+        />
+        <button class="filter active" data-category="All">All</button>
+        <button class="filter" data-category="Python">Python</button>
+        <button class="filter" data-category="HTML">HTML</button>
+        <button class="filter" data-category="CSS">CSS</button>
+        <button class="filter" data-category="JavaScript">JavaScript</button>
+      </div>
+
+      <div id="tutorialGrid" class="cards">
+        <article
+          class="card tutorial-item"
+          data-category="Python"
+          data-search="python variables basics"
+        >
+          <div class="card-icon python">🐍</div>
+          <p class="tag">PYTHON</p>
+          <h3>Python Variables</h3>
+          <p>Learn how variables store values.</p>
+          <a href="python.html">Read tutorial →</a>
+        </article>
+        <article
+          class="card tutorial-item"
+          data-category="Python"
+          data-search="python if else conditions"
+        >
+          <div class="card-icon python">🐍</div>
+          <p class="tag">PYTHON</p>
+          <h3>Python If Else</h3>
+          <p>Make decisions in your programs.</p>
+          <a href="python.html#conditions">Read tutorial →</a>
+        </article>
+        <article
+          class="card tutorial-item"
+          data-category="HTML"
+          data-search="html basics tags"
+        >
+          <div class="card-icon html">🌐</div>
+          <p class="tag">HTML</p>
+          <h3>HTML Basics</h3>
+          <p>Understand tags and page structure.</p>
+          <a href="html.html">Read tutorial →</a>
+        </article>
+        <article
+          class="card tutorial-item"
+          data-category="HTML"
+          data-search="html links headings"
+        >
+          <div class="card-icon html">🌐</div>
+          <p class="tag">HTML</p>
+          <h3>HTML Headings & Links</h3>
+          <p>Create headings and clickable links.</p>
+          <a href="html.html#headings">Read tutorial →</a>
+        </article>
+        <article
+          class="card tutorial-item"
+          data-category="CSS"
+          data-search="css selectors basics"
+        >
+          <div class="card-icon css">🎨</div>
+          <p class="tag">CSS</p>
+          <h3>CSS Selectors</h3>
+          <p>Target HTML elements with CSS.</p>
+          <a href="css.html">Read tutorial →</a>
+        </article>
+        <article
+          class="card tutorial-item"
+          data-category="CSS"
+          data-search="css flexbox layout"
+        >
+          <div class="card-icon css">🎨</div>
+          <p class="tag">CSS</p>
+          <h3>CSS Flexbox</h3>
+          <p>Create flexible page layouts.</p>
+          <a href="css.html#flexbox">Read tutorial →</a>
+        </article>
+        <article
+          class="card tutorial-item"
+          data-category="JavaScript"
+          data-search="javascript variables basics"
+        >
+          <div class="card-icon js">⚡</div>
+          <p class="tag">JAVASCRIPT</p>
+          <h3>JavaScript Variables</h3>
+          <p>Store and work with information.</p>
+          <a href="javascript.html">Read tutorial →</a>
+        </article>
+        <article
+          class="card tutorial-item"
+          data-category="JavaScript"
+          data-search="javascript functions"
+        >
+          <div class="card-icon js">⚡</div>
+          <p class="tag">JAVASCRIPT</p>
+          <h3>JavaScript Functions</h3>
+          <p>Organize reusable blocks of code.</p>
+          <a href="javascript.html#functions">Read tutorial →</a>
+        </article>
+      </div>
+      <p id="noResults" class="no-results">No tutorials found.</p>
+    </main>
+    <footer>
+      <div>
+        <strong>CodeLearn Hub</strong>
+        <p>Simple programming education for everyone.</p>
+      </div>
+      <div>
+        <a href="tutorials.html">Tutorials</a><a href="about.html">About</a>
+      </div>
+      <p class="copyright">© 2026 CodeLearn Hub</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

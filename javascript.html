@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript Basics | CodeLearn Hub</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="logo" href="index.html">Code<span>Learn</span> Hub</a>
+      <nav class="desktop-nav">
+        <a href="index.html">Home</a
+        ><a href="tutorials.html" class="active">Tutorials</a
+        ><a href="about.html">About</a>
+      </nav>
+      <div class="top-actions">
+        <button id="themeToggle" class="icon-btn">🌙</button
+        ><button id="menuToggle" class="icon-btn mobile-only">☰</button>
+      </div>
+    </header>
+    <div id="mobileMenu" class="mobile-menu">
+      <a href="index.html">Home</a><a href="tutorials.html">Tutorials</a
+      ><a href="about.html">About</a>
+    </div>
+    <main class="article-layout">
+      <aside class="article-sidebar">
+        <h3>JavaScript</h3>
+        <a href="#variables">Variables</a><a href="#conditions">Conditions</a
+        ><a href="#functions">Functions</a>
+      </aside>
+      <article class="article">
+        <p class="eyebrow">JAVASCRIPT TUTORIAL</p>
+        <h1>JavaScript Basics</h1>
+        <p class="lead">
+          JavaScript adds behavior and interactivity to websites.
+        </p>
+        <h2 id="variables">1. Variables</h2>
+        <pre><code>let name = "Alex";
+let age = 20;
+
+console.log(name);</code></pre>
+        <h2 id="conditions">2. Conditions</h2>
+        <pre><code>let age = 20;
+
+if (age >= 18) {
+  console.log("Adult");
+} else {
+  console.log("Minor");
+}</code></pre>
+        <h2 id="functions">3. Functions</h2>
+        <pre><code>function greet(name) {
+  console.log("Hello " + name);
+}
+
+greet("Alex");</code></pre>
+        <div class="ad-placeholder"><span>Advertisement</span></div>
+        <a class="btn primary" href="tutorials.html">← Back to tutorials</a>
+      </article>
+    </main>
+    <footer><p>© 2026 CodeLearn Hub</p></footer>
+    <script src="script.js"></script>
+  </body>
+</html>

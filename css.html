@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Basics | CodeLearn Hub</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="logo" href="index.html">Code<span>Learn</span> Hub</a>
+      <nav class="desktop-nav">
+        <a href="index.html">Home</a
+        ><a href="tutorials.html" class="active">Tutorials</a
+        ><a href="about.html">About</a>
+      </nav>
+      <div class="top-actions">
+        <button id="themeToggle" class="icon-btn">🌙</button
+        ><button id="menuToggle" class="icon-btn mobile-only">☰</button>
+      </div>
+    </header>
+    <div id="mobileMenu" class="mobile-menu">
+      <a href="index.html">Home</a><a href="tutorials.html">Tutorials</a
+      ><a href="about.html">About</a>
+    </div>
+    <main class="article-layout">
+      <aside class="article-sidebar">
+        <h3>CSS</h3>
+        <a href="#selectors">Selectors</a><a href="#flexbox">Flexbox</a
+        ><a href="#box">Box Model</a>
+      </aside>
+      <article class="article">
+        <p class="eyebrow">CSS TUTORIAL</p>
+        <h1>CSS Basics</h1>
+        <p class="lead">
+          CSS controls the appearance and layout of HTML elements.
+        </p>
+        <h2 id="selectors">1. Selectors</h2>
+        <pre><code>p {
+  font-size: 18px;
+}
+
+.title {
+  font-weight: bold;
+}</code></pre>
+        <h2 id="flexbox">2. Flexbox</h2>
+        <p>Flexbox makes it easier to arrange elements in rows or columns.</p>
+        <pre><code>.container {
+  display: flex;
+  gap: 20px;
+}</code></pre>
+        <h2 id="box">3. Box Model</h2>
+        <p>
+          Every HTML element can be understood as a box containing content,
+          padding, border and margin.
+        </p>
+        <pre><code>.card {
+  padding: 20px;
+  margin: 10px;
+  border: 1px solid #ccc;
+}</code></pre>
+        <div class="ad-placeholder"><span>Advertisement</span></div>
+        <a class="btn primary" href="tutorials.html">← Back to tutorials</a>
+      </article>
+    </main>
+    <footer><p>© 2026 CodeLearn Hub</p></footer>
+    <script src="script.js"></script>
+  </body>
+</html>

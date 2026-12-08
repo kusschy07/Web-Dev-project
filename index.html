@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="CodeLearn Hub - simple programming tutorials for students and beginners."
+    />
+    <title>CodeLearn Hub | Learn Programming</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="logo" href="index.html">Code<span>Learn</span> Hub</a>
+      <nav class="desktop-nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="tutorials.html">Tutorials</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="top-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle dark mode">
+          🌙
+        </button>
+        <button
+          id="menuToggle"
+          class="icon-btn mobile-only"
+          aria-label="Open menu"
+        >
+          ☰
+        </button>
+      </div>
+    </header>
+
+    <div id="mobileMenu" class="mobile-menu">
+      <a href="index.html">Home</a>
+      <a href="tutorials.html">Tutorials</a>
+      <a href="about.html">About</a>
+    </div>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <p class="eyebrow">LEARN • PRACTICE • BUILD</p>
+          <h1>Learn programming<br /><span>one step at a time.</span></h1>
+          <p class="hero-text">
+            Simple programming tutorials, examples and exercises for students
+            and beginners.
+          </p>
+          <div class="hero-buttons">
+            <a class="btn primary" href="tutorials.html">Explore Tutorials</a>
+            <a class="btn secondary" href="#categories">Browse Categories</a>
+          </div>
+          <div class="search-box">
+            <span>⌕</span>
+            <input
+              id="homeSearch"
+              type="search"
+              placeholder="Search Python, HTML, CSS, JavaScript..."
+            />
+          </div>
+          <div id="searchResults" class="search-results"></div>
+        </div>
+      </section>
+
+      <section class="layout" id="categories">
+        <aside class="sidebar">
+          <h3>Categories</h3>
+          <a href="tutorials.html?category=Python">🐍 Python</a>
+          <a href="tutorials.html?category=HTML">🌐 HTML</a>
+          <a href="tutorials.html?category=CSS">🎨 CSS</a>
+          <a href="tutorials.html?category=JavaScript">⚡ JavaScript</a>
+          <a href="tutorials.html">📚 All Tutorials</a>
+        </aside>
+
+        <div class="content">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">START HERE</p>
+              <h2>Popular tutorials</h2>
+            </div>
+            <a href="tutorials.html">View all →</a>
+          </div>
+
+          <div class="cards">
+            <article class="card">
+              <div class="card-icon python">🐍</div>
+              <p class="tag">PYTHON</p>
+              <h3>Python Variables</h3>
+              <p>
+                Understand variables and how to store information in Python.
+              </p>
+              <a href="python.html">Read tutorial →</a>
+            </article>
+
+            <article class="card">
+              <div class="card-icon html">🌐</div>
+              <p class="tag">HTML</p>
+              <h3>HTML Basics</h3>
+              <p>
+                Learn the structure of a webpage and the most useful HTML tags.
+              </p>
+              <a href="html.html">Read tutorial →</a>
+            </article>
+
+            <article class="card">
+              <div class="card-icon css">🎨</div>
+              <p class="tag">CSS</p>
+              <h3>CSS Selectors</h3>
+              <p>
+                Learn how CSS selectors target elements and control their
+                appearance.
+              </p>
+              <a href="css.html">Read tutorial →</a>
+            </article>
+
+            <article class="card">
+              <div class="card-icon js">⚡</div>
+              <p class="tag">JAVASCRIPT</p>
+              <h3>JavaScript Basics</h3>
+              <p>
+                Start using variables, functions and conditions in JavaScript.
+              </p>
+              <a href="javascript.html">Read tutorial →</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="ad-placeholder">
+        <span>Advertisement</span>
+      </section>
+
+      <section class="why">
+        <p class="eyebrow">WHY CODELEARN HUB?</p>
+        <h2>Designed for practical learning.</h2>
+        <div class="features">
+          <div>
+            <strong>01</strong>
+            <h3>Simple explanations</h3>
+            <p>Learn difficult programming ideas using clear language.</p>
+          </div>
+          <div>
+            <strong>02</strong>
+            <h3>Code examples</h3>
+            <p>See practical code that you can copy, test and modify.</p>
+          </div>
+          <div>
+            <strong>03</strong>
+            <h3>Learn at your pace</h3>
+            <p>Use the tutorials whenever you need them.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div>
+        <strong>CodeLearn Hub</strong>
+        <p>Simple programming education for everyone.</p>
+      </div>
+      <div>
+        <a href="tutorials.html">Tutorials</a><a href="about.html">About</a>
+      </div>
+      <p class="copyright">© 2026 CodeLearn Hub</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

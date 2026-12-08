@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Python Basics | CodeLearn Hub</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="logo" href="index.html">Code<span>Learn</span> Hub</a>
+      <nav class="desktop-nav">
+        <a href="index.html">Home</a
+        ><a href="tutorials.html" class="active">Tutorials</a
+        ><a href="about.html">About</a>
+      </nav>
+      <div class="top-actions">
+        <button id="themeToggle" class="icon-btn">🌙</button
+        ><button id="menuToggle" class="icon-btn mobile-only">☰</button>
+      </div>
+    </header>
+    <div id="mobileMenu" class="mobile-menu">
+      <a href="index.html">Home</a><a href="tutorials.html">Tutorials</a
+      ><a href="about.html">About</a>
+    </div>
+    <main class="article-layout">
+      <aside class="article-sidebar">
+        <h3>Python</h3>
+        <a href="#variables">Variables</a><a href="#conditions">If Else</a
+        ><a href="#loops">Loops</a><a href="#functions">Functions</a>
+      </aside>
+      <article class="article">
+        <p class="eyebrow">PYTHON TUTORIAL</p>
+        <h1>Python Basics</h1>
+        <p class="lead">
+          Python is a popular programming language known for its readable syntax
+          and wide range of uses.
+        </p>
+        <h2 id="variables">1. Variables</h2>
+        <p>A variable stores a value that your program can use later.</p>
+        <pre><code>name = "Alex"
+age = 20
+
+print(name)
+print(age)</code></pre>
+        <h2 id="conditions">2. If Else</h2>
+        <p>Conditions allow a program to make decisions.</p>
+        <pre><code>age = 20
+
+if age >= 18:
+    print("Adult")
+else:
+    print("Minor")</code></pre>
+        <h2 id="loops">3. Loops</h2>
+        <p>A loop repeats code.</p>
+        <pre><code>for number in range(5):
+    print(number)</code></pre>
+        <h2 id="functions">4. Functions</h2>
+        <p>Functions are reusable blocks of code.</p>
+        <pre><code>def greet(name):
+    print("Hello", name)
+
+greet("Alex")</code></pre>
+        <div class="ad-placeholder"><span>Advertisement</span></div>
+        <a class="btn primary" href="tutorials.html">← Back to tutorials</a>
+      </article>
+    </main>
+    <footer><p>© 2026 CodeLearn Hub</p></footer>
+    <script src="script.js"></script>
+  </body>
+</html>
